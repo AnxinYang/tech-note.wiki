@@ -7,6 +7,10 @@
 winsat disk -drive <drive letter>
 ```
 #### Example with result
+
+<details>
+  <summary>Expand</summary>
+
 ```
 C:\Windows\system32>winsat disk -drive d
 Windows System Assessment Tool
@@ -33,3 +37,5 @@ Windows System Assessment Tool
 > Latency: Maximum                             0.448 ms          8.9
 > Average Read Time with Random Writes         0.107 ms          8.9
 ```
+
+</details>
