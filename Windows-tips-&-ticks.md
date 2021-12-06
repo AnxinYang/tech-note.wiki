@@ -1,12 +1,12 @@
 
 ### Check disk read/write speed with cmd command
 
-#### Command
+*Command*
 
 ```
 winsat disk -drive <drive letter>
 ```
-#### Example with result
+**Example with result**
 
 <details>
   <summary>Expand</summary>
