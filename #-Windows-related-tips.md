@@ -1,4 +1,3 @@
-# Windows related tips
 
 # Check disk read/write speed with cmd command
 #### Description
