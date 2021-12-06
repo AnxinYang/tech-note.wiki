@@ -1,6 +1,6 @@
-Windows related tips
+# Windows related tips
 
-## Check disk read/write speed with cmd command
+# Check disk read/write speed with cmd command
 #### Description
 
 Check disk read/write speed with cmd command
