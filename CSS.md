@@ -1,7 +1,9 @@
 ## Selector
 
-### :is and :where
+### :is, :any and :where
+
 [:is](https://developer.mozilla.org/en-US/docs/Web/CSS/:is)
+
 [:where](https://developer.mozilla.org/en-US/docs/Web/CSS/:where)
 
 > The difference between the two is that :is() counts towards the specificity of the overall selector (it takes the specificity of its most specific argument), whereas :where() has a specificity value of 0. 
