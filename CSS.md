@@ -65,3 +65,8 @@ Represents every `<p>` that is the first element in a group of siblings. This is
 `p:nth-child(n+8):nth-child(-n+15)`
 
 Represents the eighth through the fifteenth `<p>` elements of a group of siblings.
+
+## Container Query
+> This is an early stage specification
+
+[Details](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries)
