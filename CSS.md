@@ -24,6 +24,7 @@
 * :nth-last-of-type()
 
 > nth-type pseudo classes takes a single argument that describes a pattern for matching element indices in a list of siblings. Element indices are 1-based.
+
 [Details](https://developer.mozilla.org/en-US/docs/Web/CSS/:nth-child)
 
 ## Container Query
