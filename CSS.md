@@ -1,7 +1,7 @@
 ## Selector
 
 ### Pseudo classes
-####:first-child()
+#### :first-child()
 
 :last-child()
 
