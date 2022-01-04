@@ -56,12 +56,12 @@ Represents the first three elements. [=-0+3, -1+3, -2+3]
 
 `p:nth-child(n)`
 
-Represents every <p> element in a group of siblings. This selects the same elements as a simple p selector (although with a higher specificity).
+Represents every `<p>` element in a group of siblings. This selects the same elements as a simple p selector (although with a higher specificity).
 
 `p:nth-child(1) or p:nth-child(0n+1)`
 
-Represents every <p> that is the first element in a group of siblings. This is the same as the :first-child selector (and has the same specificity).
+Represents every `<p>` that is the first element in a group of siblings. This is the same as the :first-child selector (and has the same specificity).
 
 `p:nth-child(n+8):nth-child(-n+15)`
 
-Represents the eighth through the fifteenth <p> elements of a group of siblings.
+Represents the eighth through the fifteenth `<p>` elements of a group of siblings.
