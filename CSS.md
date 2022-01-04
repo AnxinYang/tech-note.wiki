@@ -7,7 +7,7 @@
 * :only-child()
 * :first-of-type()
 * :last-of-type()
-* :only-of-type
+* :only-of-type()
 
 #### nth-type Pseudo Classes
 * :nth-child()
