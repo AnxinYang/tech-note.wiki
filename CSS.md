@@ -42,3 +42,6 @@
 
 ## Misc.
 `vw` and `vh` includes scroll bar.
+
+window.scroll() not working? A possible cause could be overflow-x: hidden; on one of the root elements: body, html or #__next.
+try to add min-height: 100% to it or replace it with overflow-x: clip;.
